@@ -69,9 +69,29 @@ The second CTE combines company, industry, funding, and date information to calc
 
 ## 📈 Business Insights
 
-This analysis helps identify which industries experienced the greatest growth in unicorn creation during the selected period. By combining the number of unicorns with their average valuation, investors can better understand where high-growth opportunities emerged and compare the relative strength of different sectors.
+- **Fintech** experienced the highest growth among the three
+  industries, increasing by 820% between 2020 and 2021.
 
----
+- Fintech accounted for 45.39% of all new unicorns across
+  the three leading industries in 2021.
+
+- Internet Software & Services recorded a 495% increase,
+  making it the second-fastest-growing industry.
+
+- Despite its rapid expansion, the average valuation of new
+  Fintech unicorns decreased by 36.49%, from $4.33 billion
+  in 2020 to $2.75 billion in 2021.
+
+## 💡 Business Recommendations
+
+- Prioritize Fintech for further investment research due to
+  its strong growth and market presence.
+
+- Evaluate industry-specific risks, market volatility,
+  regulatory changes and future capital requirements.
+
+- Analyze profitability, historical investment returns
+  and business sustainability before allocating capital.
 
 ## 📚 Key Learnings
 
