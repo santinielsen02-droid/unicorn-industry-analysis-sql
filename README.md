@@ -8,8 +8,6 @@ A venture capital firm wants to identify the industries that generated the highe
 
 ## 📊 Final Query Output
 
-> *(Insert the screenshot of your final SQL query result here)*
-
 ![Final Result](final_result.png)
 
 ---
